@@ -1,0 +1,6 @@
+{
+  "name": "Shree Tech Mobile Store",
+  "description": "Authorized multi-brand smartphone retail showroom offering flagship phones, accessories, instant exchange, and 0% interest financing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
